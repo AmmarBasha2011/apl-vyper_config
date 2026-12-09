@@ -1,20 +1,20 @@
 {
-  "name": "vyper_config",
-  "package": "vyper-config",
-  "version": "1.0.0",
-  "title": "مكتبة vyper_config — مكتبة vyper للغة APL للغة APL",
-  "description": "مكتبة vyper للغة APL. كلمات عربية للغة APL تلف حزمة vyper.",
-  "entry": "vyper_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vyper-config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vyper_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vyper_config"
+ "name": "vyper_config",
+ "package": "vyper-config",
+ "version": "1.0.0",
+ "title": "مكتبة vyper_config للغة APL",
+ "description": "مكتبة vyper للغة APL. كلمات عربية للغة APL تلف حزمة vyper.",
+ "entry": "vyper_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vyper-config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vyper_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vyper_config"
 }
