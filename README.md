@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة vyper_config للغة APL
 
 مكتبة vyper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vyper`.
